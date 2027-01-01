@@ -4,7 +4,7 @@ RimOPS stands for **RimWorld Open-Source Projects & Support**.
 
 ## Multiplayer for RimWorld 1.7
 
-We maintain two mods for RimWorld 1.7. Start with Multiplayer to play together. Add Multiplayer-Compatibility
+We maintain two multiplayer mods for RimWorld 1.7. Start with Multiplayer to play together. Add Multiplayer-Compatibility
 to keep supported mods in sync between players.
 
 | Mod | GitHub builds | Report a problem |
