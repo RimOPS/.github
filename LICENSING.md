@@ -1,6 +1,6 @@
 # Licensing policy
 
-These rules apply to every repository in the RimWorld-mods-patches GitHub organization. Each
+These rules apply to every repository in the RimOPS GitHub organization. Each
 repository applies them in its own `LICENSE`, `NOTICE` and file headers. This is a working policy,
 not legal advice.
 
